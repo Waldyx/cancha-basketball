@@ -2942,6 +2942,808 @@ const _rawZapatillas: Zapatilla[] = [
     ],
   },
 
+  // PUMA COURT RIDER CHAOS
+  {
+    id: "puma-court-rider-chaos",
+    slug: "puma-court-rider-chaos",
+    marca: "Puma",
+    modelo: "Court Rider Chaos",
+    generacion: 1,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Amortiguación Puma", "Empeine textil y sintético", "Suela de goma"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Zapatilla baja de Puma para equipo, con empeine textil y sintético y suela de goma. Muy rebajada en Atmósfera.",
+    pros: ["Muy rebajada", "Empeine transpirable", "Muchos colores en la tienda"],
+    contras: ["Puma no detalla la espuma", "Gama de entrada", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Opción barata para empezar o para entrenar en pabellón.",
+    imagen_principal: "/shoes/puma-court-rider-chaos.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/puma/zapatillas-de-baloncesto-puma-court-rider-chaos-hombre-168487.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 100, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fpuma%2Fzapatillas-de-baloncesto-puma-court-rider-chaos-hombre-168487.html", precio_actual: 40, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 7 tallas
+    ],
+  },
+
+  // PUMA COURT RIDER 2.0
+  {
+    id: "puma-court-rider-2",
+    slug: "puma-court-rider-2",
+    marca: "Puma",
+    modelo: "Court Rider 2.0",
+    generacion: 2,
+    año_lanzamiento: 2023, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Goma de alta abrasión", "Empeine textil"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "low-top", "value"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La Court Rider 2.0 destaca por su suela de goma adherente y de alta resistencia a la abrasión.",
+    pros: ["Goma resistente y con agarre", "Precio muy bajo"],
+    contras: ["Modelo ya veterano", "Pocas tallas en algunos colores", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para quien quiere gastar lo mínimo y prioriza que la suela aguante.",
+    imagen_principal: "/shoes/puma-court-rider-2.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/puma/zapatillas-de-baloncesto-puma-court-rider-20-verde-164869.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 100, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fpuma%2Fzapatillas-de-baloncesto-puma-court-rider-20-verde-164869.html", precio_actual: 42.79, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 5 tallas
+    ],
+  },
+
+  // PUMA COURT PRO 2
+  {
+    id: "puma-court-pro-2",
+    slug: "puma-court-pro-2",
+    marca: "Puma",
+    modelo: "Court Pro 2",
+    generacion: 2,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Construcción ultraligera", "Suela de goma", "Interior textil"],
+    predecesor_id: null,
+    sucesor_id: "puma-court-pro-3",
+    peso_real_g: 340, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 6, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 6, estabilidad: 6, peso_score: 8,
+      durabilidad_outdoor: 5, ventilacion: 6,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "ligera", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Zapatilla de pista ligera y flexible, con interior textil y suela de goma.",
+    pros: ["Ligera y flexible", "Muy barata", "A la venta en Atmósfera y Forum"],
+    contras: ["Amortiguación básica", "Poca sujeción para jugadores pesados", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para iniciación y jugadores ligeros que buscan una zapatilla sencilla.",
+    imagen_principal: "/shoes/puma-court-pro-2.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/puma/zapatillas-de-futbol-sala-puma-court-pro-2-white-vibrant-blue-hombre-166959.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 75, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fpuma%2Fzapatillas-de-futbol-sala-puma-court-pro-2-white-vibrant-blue-hombre-166959.html", precio_actual: 44.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 8 tallas
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fpuma-zapatilla-baloncesto-court-pro-2-ment-312180-02-1001048132-p", precio_actual: 46.19, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 6 tallas
+    ],
+  },
+
+  // PUMA COURT PRO 3
+  {
+    id: "puma-court-pro-3",
+    slug: "puma-court-pro-3",
+    marca: "Puma",
+    modelo: "Court Pro 3",
+    generacion: 3,
+    año_lanzamiento: 2026, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Entresuela de EVA ligera", "Empeine de malla con refuerzos", "Suela de goma adherente"],
+    predecesor_id: "puma-court-pro-2",
+    sucesor_id: null,
+    peso_real_g: 360, // ESTIMADO: sin peso publicado
+    altura: "mid",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 8,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "entrada-gama"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La tercera Court Pro: caña media, malla transpirable, entresuela blanda de EVA y suela muy adherente, con al menos un 20% de material reciclado.",
+    pros: ["Suela adherente y resistente", "Caña media con apoyo en el tobillo", "Precio de entrada"],
+    contras: ["EVA sencilla, con poco rebote", "Peso sin publicar", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Buena primera zapatilla si quieres algo de apoyo en el tobillo sin gastar mucho.",
+    imagen_principal: "/shoes/puma-court-pro-3.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.forumsport.com/es-es/puma-zapatilla-baloncesto-court-pro-3-313830-1001140564-p" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 52, // Sin tarifa oficial comprobada: precio de Forum Sport
+    links_compra: [
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fpuma-zapatilla-baloncesto-court-pro-3-313830-1001140564-p", precio_actual: 51.74, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 10 tallas
+    ],
+  },
+
+  // PUMA DAGGER
+  {
+    id: "puma-dagger",
+    slug: "puma-dagger",
+    marca: "Puma",
+    modelo: "Dagger",
+    generacion: 1,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Suela de goma con ranuras flexibles", "Sintético y malla", "Ojales reforzados"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 380, // ESTIMADO: sin peso publicado
+    altura: "mid",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 6, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 6, estabilidad: 6, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 6,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "entrada-gama"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Zapatilla de caña media con sintético y malla, cordones con ojales reforzados y suela con ranuras de flexión.",
+    pros: ["Ajuste ceñido y seguro", "Suela flexible", "Rebajada casi a la mitad"],
+    contras: ["Amortiguación sin tecnología detallada", "Gama de entrada", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para entrenar y jugar partidos de nivel iniciación.",
+    imagen_principal: "/shoes/puma-dagger.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/puma/zapatillas-de-baloncesto-puma-dagger-blanco-azul-148362.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 85, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fpuma%2Fzapatillas-de-baloncesto-puma-dagger-blanco-azul-148362.html", precio_actual: 46.75, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 7 tallas
+    ],
+  },
+
+  // PUMA GENETICS
+  {
+    id: "puma-genetics",
+    slug: "puma-genetics",
+    marca: "Puma",
+    modelo: "Genetics",
+    generacion: 1,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["ProFoam", "Malla tejida", "Agarre lateral tipo mordaza"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 380, // ESTIMADO: sin peso publicado
+    altura: "mid",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "woven",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Puma con entresuela ProFoam de EVA, malla tejida y refuerzos en antepié y lateral para sujetar el pie.",
+    pros: ["ProFoam amortigua e impulsa", "Buena sujeción lateral sobre el papel", "Malla transpirable"],
+    contras: ["Casi sin descuento", "Quedan pocas tallas", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para quien quiere algo más de espuma que en las Puma de entrada.",
+    imagen_principal: "/shoes/puma-genetics.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/puma/zapatillas-de-baloncesto-puma-genetics-118013.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 80, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fpuma%2Fzapatillas-de-baloncesto-puma-genetics-118013.html", precio_actual: 79, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 4 tallas
+    ],
+  },
+
+  // ADIDAS INITIATION
+  {
+    id: "adidas-initiation",
+    slug: "adidas-initiation",
+    marca: "Adidas",
+    modelo: "Initiation",
+    generacion: 1,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Empeine textil y sintético", "Cuello acolchado", "Suela de goma"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 360, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 6, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 6, estabilidad: 6, peso_score: 8,
+      durabilidad_outdoor: 5, ventilacion: 6,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "entrada-gama"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La zapatilla de iniciación de adidas: textil y sintético, cuello acolchado, plantilla extraíble y suela de goma.",
+    pros: ["Ligera y flexible", "Plantilla extraíble", "Precio contenido"],
+    contras: ["Amortiguación básica", "Pensada para nivel inicial", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para quien empieza a jugar y quiere una adidas sencilla.",
+    imagen_principal: "/shoes/adidas-initiation.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/adidas/zapatillas-de-baloncesto-adidas-initiation-negro-148349.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 80, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-initiation-negro-148349.html", precio_actual: 64, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 7 tallas
+    ],
+  },
+
+  // ADIDAS BB LEGENDS LOW
+  {
+    id: "adidas-bb-legends-low",
+    slug: "adidas-bb-legends-low",
+    marca: "Adidas",
+    modelo: "BB Legends Low",
+    generacion: 1,
+    año_lanzamiento: 2024, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Ajuste regular", "Suela de goma"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 6, amortiguacion: 5, respuesta: 5,
+      soporte_lateral: 5, estabilidad: 6, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 6,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "low-top", "value"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Zapatilla baja de diseño clásico, ajuste regular y suela de goma.",
+    pros: ["Precio muy bajo", "Diseño que también sirve para la calle"],
+    contras: ["Sin tecnología de amortiguación destacada", "Más básica que el resto", "Sin reseñas: la nota es una estimación"],
+    veredicto: "La opción barata para jugar de vez en cuando.",
+    imagen_principal: "/shoes/adidas-bb-legends-low.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/adidas/zapatillas-de-baloncesto-adidas-bb-legends-low-blanco-123210.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 80, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-bb-legends-low-blanco-123210.html", precio_actual: 32, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 5 tallas
+    ],
+  },
+
+  // ADIDAS SUBZONE
+  {
+    id: "adidas-subzone",
+    slug: "adidas-subzone",
+    marca: "Adidas",
+    modelo: "Subzone",
+    generacion: 1,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Cloudfoam", "Piel sintética, malla y TPU", "Forro textil"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 360, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 6, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 6, estabilidad: 6, peso_score: 8,
+      durabilidad_outdoor: 5, ventilacion: 6,
+    },
+    categoria_principal: "balanced",
+    tags: ["budget", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Zapatilla con mediasuela Cloudfoam y parte superior de piel sintética, malla y TPU.",
+    pros: ["Aterrizajes blandos con Cloudfoam", "Empeine resistente", "Precio contenido"],
+    contras: ["Cloudfoam tiene poco rebote", "Gama de entrada", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para uso recreativo y entrenamientos sin mucha exigencia.",
+    imagen_principal: "/shoes/adidas-subzone.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.atmosferasport.es/adidas/zapatillas-de-baloncesto-adidas-subzone-amarillo-128157.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 75, // Precio tachado de Atmósfera
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-subzone-amarillo-128157.html", precio_actual: 60, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 6 tallas
+    ],
+  },
+
+  // 361° BIG3 6.0
+  {
+    id: "361-big3-6",
+    slug: "361-big3-6",
+    marca: "361°",
+    modelo: "BIG3 6.0",
+    generacion: 6,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Entresuela Engine Drive de tres capas", "QU!KCQTECH", "Placa antitorsión de nailon", "Tejido Jiaozong"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 380, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "woven",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 8, respuesta: 8,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "responsive",
+    tags: ["china-brand", "low-top", "value"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La sexta BIG3 de 361°: entresuela Engine Drive de tres capas, placa antitorsión de nailon y empeine de punto. A la venta en Forum Sport.",
+    pros: ["Espuma QU!K con rebote", "Placa de estabilidad", "Forum la envía desde España"],
+    contras: ["Peso sin publicar", "Menos conocida que las grandes marcas", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Mucha tecnología por su precio para jugadores dinámicos.",
+    imagen_principal: "/shoes/361-big3-6.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.forumsport.com/es-es/361o-zapatilla-baloncesto-big3-60-home-w572521110-1-1001083953-p" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 84, // Sin tarifa oficial comprobada: precio de Forum Sport
+    links_compra: [
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2F361o-zapatilla-baloncesto-big3-60-home-w572521110-1-1001083953-p", precio_actual: 84, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 9 tallas
+    ],
+  },
+
+  // 361° BIG3 ATTACK 3.0
+  {
+    id: "361-big3-attack-3",
+    slug: "361-big3-attack-3",
+    marca: "361°",
+    modelo: "BIG3 Attack 3.0",
+    generacion: 3,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Entresuela ENRG-X", "Malla MONO-yarn", "Puntera y talón reforzados"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["china-brand", "budget", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Versión de entrada de la línea BIG3: entresuela de compuesto ENRG-X, malla ligera y refuerzos en puntera y talón.",
+    pros: ["Malla muy transpirable", "Buen rebote para su precio", "Muchas tallas en Forum"],
+    contras: ["Menos sujeción que la BIG3 principal", "Peso sin publicar", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para jugar a menudo gastando poco.",
+    imagen_principal: "/shoes/361-big3-attack-3.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.forumsport.com/es-es/361o-zapatilla-baloncesto-big3-attack-30-w572521103-4-1001083952-p" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 70, // Sin tarifa oficial comprobada: precio de Forum Sport
+    links_compra: [
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2F361o-zapatilla-baloncesto-big3-attack-30-w572521103-4-1001083952-p", precio_actual: 70, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 11 tallas
+    ],
+  },
+
+  // 361° TEAM JOKER
+  {
+    id: "361-team-joker",
+    slug: "361-team-joker",
+    marca: "361°",
+    modelo: "Team Joker",
+    generacion: 1,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["QU!KCQTECH (CQT)", "Refuerzos de estabilidad"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 400, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 7, respuesta: 7,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 6,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["china-brand", "value"],
+    ideal_para: {
+      posiciones: ["ala-pivot", "pivot"],
+      peso_jugador_kg: [75, 115],
+      estilos: ["potente", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La zapatilla de equipo inspirada en Nikola Jokić, con espuma CQT y pensada para jugadores altos y potentes.",
+    pros: ["Amortiguación CQT con soporte al aterrizar", "Estable en la pintura", "Buen precio para una línea con firma"],
+    contras: ["Pensada para pesos altos: un base la notará pesada", "Peso sin publicar", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para pívots y ala-pívots que quieren estabilidad sin pagar una Joker.",
+    imagen_principal: "/shoes/361-team-joker.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.forumsport.com/es-es/361o-zapatilla-baloncesto-team-joker-joker-w572511105-5-1001083956-p" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 81, // Sin tarifa oficial comprobada: precio de Forum Sport
+    links_compra: [
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2F361o-zapatilla-baloncesto-team-joker-joker-w572511105-5-1001083956-p", precio_actual: 80.64, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 8 tallas
+    ],
+  },
+
+  // JORDAN MAX AURA 7
+  {
+    id: "jordan-max-aura-7",
+    slug: "jordan-max-aura-7",
+    marca: "Jordan",
+    modelo: "Max Aura 7",
+    generacion: 7,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Unidad Air-Sole", "Mediasuela de espuma", "Piel y textil"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 420, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 5,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["jordan", "budget", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La Jordan asequible con estética inspirada en las AJ 10 y 11: cámara Air, mediasuela de espuma y piel con textil.",
+    pros: ["Cámara Air que reparte el impacto", "Piel duradera", "Sirve también para la calle"],
+    contras: ["Más pesada y calurosa que una de rendimiento", "Pensada tanto para estilo como para pista", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para quien quiere una Jordan para entrenar y para vestir.",
+    imagen_principal: "/shoes/jordan-max-aura-7.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.forumsport.com/es-es/nike-zapatilla-baloncesto-jordan-max-aura-7-hq2091-1001068685-p" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 83, // Sin tarifa oficial comprobada: precio de Forum Sport
+    links_compra: [
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fnike-zapatilla-baloncesto-jordan-max-aura-7-hq2091-1001068685-p", precio_actual: 83.15, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 6 tallas
+    ],
+  },
+
+  // JORDAN ALL GAME
+  {
+    id: "jordan-all-game",
+    slug: "jordan-all-game",
+    marca: "Jordan",
+    modelo: "All Game",
+    generacion: 1,
+    año_lanzamiento: 2026, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Air Zoom", "Empeine de ante", "Suela híbrida"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 390, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 7, respuesta: 7,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 6,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "responsive",
+    tags: ["jordan", "low-top", "value"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Jordan baja con ante, Air Zoom y una suela híbrida pensada para interior y exterior.",
+    pros: ["Air Zoom con despegue rápido", "Suela para interior y calle", "Muchas tallas en Forum"],
+    contras: ["El ante da calor y se mancha", "Peso sin publicar", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para jugadores que alternan pabellón y calle y quieren una Jordan por debajo de 90 €.",
+    imagen_principal: "/shoes/jordan-all-game.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.forumsport.com/es-es/nike-zapatilla-baloncesto-jordan-all-game-neblro-iq6576-1001118818-p" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 80, // Sin tarifa oficial comprobada: precio de Forum Sport
+    links_compra: [
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fnike-zapatilla-baloncesto-jordan-all-game-neblro-iq6576-1001118818-p", precio_actual: 79.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 11 tallas
+    ],
+  },
+
+  // NIKE S.T. FLARE 2
+  {
+    id: "nike-st-flare-2",
+    slug: "nike-st-flare-2",
+    marca: "Nike",
+    modelo: "S.T. Flare 2",
+    generacion: 2,
+    año_lanzamiento: 2026, // sin confirmar
+    genero: "unisex",
+    tecnologia_clave: ["Air Zoom en antepié", "Cushlon 3.0", "Malla técnica"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 7, respuesta: 7,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "responsive",
+    tags: ["low-top", "nike"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La segunda S.T. Flare combina Air Zoom en el antepié con Cushlon 3.0, malla técnica y goma en la puntera.",
+    pros: ["Air Zoom y Cushlon 3.0, la receta de modelos más caros", "Malla ligera y resistente", "Puntera protegida"],
+    contras: ["Cara para ser una gama media sin reseñas", "Peso sin publicar", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para quien quiere la espuma buena de Nike sin ir a una signature.",
+    imagen_principal: "/shoes/nike-st-flare-2.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.forumsport.com/es-es/nike-zapatilla-baloncesto-nike-stflare-2-rors-io8063-1001103766-p" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 105, // Sin tarifa oficial comprobada: precio de Forum Sport
+    links_compra: [
+      { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fnike-zapatilla-baloncesto-nike-stflare-2-rors-io8063-1001103766-p", precio_actual: 105.29, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 9 tallas
+    ],
+  },
+
+  // PEAK BIG TRIANGLE 4
+  {
+    id: "peak-big-triangle-4",
+    slug: "peak-big-triangle-4",
+    marca: "Peak",
+    modelo: "Big Triangle 4",
+    generacion: 4,
+    año_lanzamiento: 2025, // sin confirmar
+    genero: "unisex",
+    signature_player: "Malik Monk",
+    tecnologia_clave: ["Amortiguación Taichi", "Refuerzos de estabilidad"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 380, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 7, respuesta: 7,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "responsive",
+    tags: ["china-brand", "low-top", "value"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La cuarta Big Triangle, en su versión de Malik Monk, con la espuma Taichi de Peak, que se adapta al impacto.",
+    pros: ["Espuma Taichi con buena respuesta", "Muy estable", "Rebajada en FuikaOmar"],
+    contras: ["Peso sin publicar", "Pocas tallas por color", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para exteriores rápidos que quieren una alternativa distinta por unos 75 €.",
+    imagen_principal: "/shoes/peak-big-triangle-4.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.fuikaomar.es/zapatillas-peak-big-triangle-4-malik-monk-purple.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 125, // Precio tachado de FuikaOmar
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-peak-big-triangle-4-malik-monk-purple.html", precio_actual: 74.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 6 tallas
+    ],
+  },
+
+  // PEAK TALENT 1
+  {
+    id: "peak-talent-1",
+    slug: "peak-talent-1",
+    marca: "Peak",
+    modelo: "Talent 1",
+    generacion: 1,
+    año_lanzamiento: 2024, // sin confirmar
+    genero: "unisex",
+    signature_player: "Andrew Wiggins",
+    tecnologia_clave: ["Ajuste ceñido", "Suela de goma"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 6, respuesta: 6,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["china-brand", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La primera Talent de Andrew Wiggins: zapatilla baja y versátil, con buen ajuste y agarre.",
+    pros: ["Buen ajuste", "Agarre correcto", "Muy rebajada"],
+    contras: ["FuikaOmar apenas detalla su tecnología", "Quedan pocas tallas", "Sin reseñas: la nota es una estimación"],
+    veredicto: "Para jugadores versátiles que la encuentren en su talla.",
+    imagen_principal: "/shoes/peak-talent-1.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.fuikaomar.es/zapatillas-peak-andrew-wiggins-talent-1-shift.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 130, // Precio tachado de FuikaOmar
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-peak-andrew-wiggins-talent-1-shift.html", precio_actual: 74.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 4 tallas
+    ],
+  },
+
   // PUMA MB WORLD.01: línea nueva de LaMelo Ball, sin reseñas; nota estimada
   {
     id: "puma-mb-world-01",
@@ -6637,6 +7439,7 @@ const _rawZapatillas: Zapatilla[] = [
 
     precio_msrp_eur: 130,
     links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-nike-sabrina-4-limelight-glow.html", precio_actual: 149.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: Limelight Glow, 4 tallas; enlazada por decisión del usuario aunque Nike sea más barata
       { tienda: "nike_es", url: "https://www.nike.com/es/t/sabrina-4-zapatillas-de-baloncesto-iicvCrwF/II0402-300", precio_actual: 129.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-09-06" },
     ],
   },
@@ -16966,6 +17769,7 @@ const _rawZapatillas: Zapatilla[] = [
     ultima_actualizacion: "2026-08-24",
     precio_msrp_eur: 129.99,
     links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-nike-ja-4-phantom.html", precio_actual: 149.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: Phantom, 8 tallas; enlazada por decisión del usuario aunque Nike sea más barata
       { tienda: "nike_es", url: "https://www.nike.com/es/t/ja-4-nightmare-zapatillas-de-baloncesto-XqVUV1MG/IM4135-405", precio_actual: 129.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-08-24" },
       { tienda: "amazon_es", url: "https://www.amazon.es/s?k=nike+ja+4+baloncesto&tag=canchazapa-21", precio_actual: 129.99, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-08-24" },
     ],
