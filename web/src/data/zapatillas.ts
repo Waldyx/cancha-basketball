@@ -2323,6 +2323,625 @@ const _rawZapatillas: Zapatilla[] = [
     ],
   },
 
+  // NIKE G.T. FUTURE
+  {
+    id: "nike-gt-future",
+    slug: "nike-gt-future",
+    marca: "Nike",
+    modelo: "G.T. Future",
+    generacion: 1,
+    año_lanzamiento: 2025,
+    genero: "unisex",
+    tecnologia_clave: ["Air Zoom Strobel", "Air Zoom en antepié", "Cushlon 3.0", "Empeine de Foamposite"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 430, // ESTIMADO: sin peso publicado
+    altura: "high",
+    horma: "estrecha",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 8, respuesta: 8,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 5,
+      durabilidad_outdoor: 7, ventilacion: 4,
+    },
+    categoria_principal: "cushion-focused",
+    tags: ["moderna"],
+    ideal_para: {
+      posiciones: ["escolta", "alero"],
+      peso_jugador_kg: [65, 95],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La G.T. Future junta Cushlon 3.0 con dos unidades Air Zoom bajo un empeine moldeado de Foamposite. The Hoops Geek destaca el rebote y el agarre; WearTesters la suspende por el ajuste.",
+    pros: ["Amortiguación con rebote y buena protección de impacto", "Agarre correcto", "Empeine resistente"],
+    contras: ["Horma larga y estrecha", "Materiales rígidos que tardan en ceder", "Cara y calurosa"],
+    veredicto: "Solo si tienes el pie estrecho y te gusta el diseño: WearTesters la ve más para la calle que para competir. Pruébala antes.",
+    imagen_principal: "/shoes/nike-gt-future.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/nike-gt-future/" },
+      { tipo: "weartesters", url: "https://weartesters.com/nike-gt-future-performance-review/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 199.99, // Tarifa en Nike ES
+    links_compra: [
+      { tienda: "nike_es", url: "https://www.nike.com/es/t/gt-future-zapatillas-de-baloncesto-OyMbWVQO/FZ5590-701", precio_actual: 199.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15" }, // 15-dic: 20 tallas en Nike ES
+    ],
+  },
+
+  // NIKE JA TWELVE TIME
+  {
+    id: "nike-ja-twelve-time",
+    slug: "nike-ja-twelve-time",
+    marca: "Nike",
+    modelo: "Ja Twelve Time",
+    generacion: 1,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    signature_player: "Ja Morant",
+    tecnologia_clave: ["Mediasuela de espuma blanda", "Parte superior moldeada", "Tracción inspirada en Ja Morant"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 7, respuesta: 8,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 3, ventilacion: 7,
+    },
+    categoria_principal: "traction-king",
+    tags: ["signature", "low-top", "value"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La versión económica de la línea de Ja Morant: empeine moldeado, mediasuela de espuma y una goma muy pegajosa. WearTesters le da un 9/10 y la pone por encima de la Ja 4.",
+    pros: ["Agarre excelente en pabellón", "Amortiguación cómoda y equilibrada", "Precio muy bajo para lo que ofrece"],
+    contras: ["La goma blanda dura poco en la calle", "Protección de impacto justa para jugadores pesados", "Solo en Nike"],
+    veredicto: "Una de las mejores compras de Nike para bases y escoltas de pabellón con presupuesto ajustado.",
+    imagen_principal: "/shoes/nike-ja-twelve-time.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "weartesters", url: "https://weartesters.com/nike-ja-twelve-time-performance-review/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 84.99, // Tarifa en Nike ES
+    links_compra: [
+      { tienda: "nike_es", url: "https://www.nike.com/es/t/ja-twelve-time-zapatillas-de-baloncesto-zoqCN8ul/IM4164-600", precio_actual: 84.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15" }, // 15-dic: 21 tallas en Nike ES
+    ],
+  },
+
+  // JORDAN HEIR SERIES 2
+  {
+    id: "jordan-heir-series-2",
+    slug: "jordan-heir-series-2",
+    marca: "Jordan",
+    modelo: "Heir Series 2",
+    generacion: 2,
+    año_lanzamiento: 2026,
+    genero: "mujer",
+    tecnologia_clave: ["Cushlon", "Air Zoom en antepié", "Carcasa exterior de sujeción"],
+    predecesor_id: "jordan-heir-series",
+    sucesor_id: null,
+    peso_real_g: 340, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 7, respuesta: 8,
+      soporte_lateral: 8, estabilidad: 7, peso_score: 8,
+      durabilidad_outdoor: 4, ventilacion: 6,
+    },
+    categoria_principal: "responsive",
+    tags: ["mujer", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [50, 75],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La segunda zapatilla de Jordan diseñada a partir de datos de jugadoras: perfil bajo, agarre pegajoso y sujeción lateral firme. The Hoops Geek le da un 7,9.",
+    pros: ["Agarre muy bueno en pista limpia", "Antepié con respuesta", "Sujeción lateral sólida"],
+    contras: ["Puede apretar el dedo pequeño", "Poca protección en el talón", "La goma pide limpieza si hay polvo"],
+    veredicto: "Para escoltas y bases ligeras que quieren sentir la pista y van a cambiar mucho de dirección. Con pie ancho, media talla más.",
+    imagen_principal: "/shoes/jordan-heir-series-2.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/jordan-heir-series-2/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 109.99, // Tarifa en Nike ES
+    links_compra: [
+      { tienda: "nike_es", url: "https://www.nike.com/es/t/jordan-heir-series-2-zapatillas-de-baloncesto-ndDbjR9E/HV4417-001", precio_actual: 109.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15" }, // 15-dic: 15 tallas en Nike ES
+    ],
+  },
+
+  // JORDAN TRIANGLE
+  {
+    id: "jordan-triangle",
+    slug: "jordan-triangle",
+    marca: "Jordan",
+    modelo: "Triangle",
+    generacion: 1,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    tecnologia_clave: ["ZoomX", "Cushlon 3.0", "Air Zoom", "Malla con fibra de carbono"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 390, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 9, respuesta: 8,
+      soporte_lateral: 6, estabilidad: 6, peso_score: 6,
+      durabilidad_outdoor: 3, ventilacion: 6,
+    },
+    categoria_principal: "cushion-focused",
+    tags: ["jordan", "low-top", "cushion"],
+    ideal_para: {
+      posiciones: ["escolta", "alero"],
+      peso_jugador_kg: [65, 95],
+      estilos: ["equilibrado", "potente"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Zapatilla baja de Jordan con ZoomX, Cushlon 3.0 y Air Zoom bajo una malla reforzada. The Hoops Geek (7,8) destaca su amortiguación y el agarre en pista limpia.",
+    pros: ["Amortiguación generosa", "Agarre excelente en pista limpia", "Empeine resistente"],
+    contras: ["Talón poco estable", "Pierde agarre con polvo", "Suele quedar algo grande"],
+    veredicto: "Para quien prioriza la amortiguación y juega en pabellón bien cuidado. Muchos pueden pedir media talla menos.",
+    imagen_principal: "/shoes/jordan-triangle.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/jordan-triangle/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 139.99, // Tarifa en Nike ES
+    links_compra: [
+      { tienda: "nike_es", url: "https://www.nike.com/es/t/jordan-triangle-zapatillas-de-baloncesto-l1TOhsm3/IB1154-002", precio_actual: 139.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15" }, // 15-dic: 16 tallas en Nike ES
+    ],
+  },
+
+  // NIKE KOBE AD PROTRO
+  {
+    id: "nike-kobe-ad-protro",
+    slug: "nike-kobe-ad-protro",
+    marca: "Nike",
+    modelo: "Kobe AD Protro",
+    generacion: 1,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    signature_player: "Kobe Bryant",
+    tecnologia_clave: ["ZoomX en antepié", "React", "Tracción de cobertura completa"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 360, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "estrecha",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 7, respuesta: 8,
+      soporte_lateral: 8, estabilidad: 7, peso_score: 8,
+      durabilidad_outdoor: 4, ventilacion: 6,
+    },
+    categoria_principal: "responsive",
+    tags: ["signature", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["explosivo", "tirador"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La Kobe A.D. de 2016 renovada con un disco de ZoomX en el antepié y mediasuela React. WearTesters le da un 7/10: mejora el agarre y la amortiguación del original, no tanto el ajuste.",
+    pros: ["Mejor agarre que la original", "Buenos materiales", "Sujeción correcta"],
+    contras: ["Horma larga y estrecha", "Precio alto para lo que aporta", "Quedan pocas tallas"],
+    veredicto: "Para fans de la línea Kobe con pie estrecho. Si buscas rendimiento por precio, hay opciones mejores.",
+    imagen_principal: "/shoes/nike-kobe-ad-protro.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "weartesters", url: "https://weartesters.com/nike-kobe-ad-protro-review/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 149.99, // Tarifa en Nike ES
+    links_compra: [
+      { tienda: "nike_es", url: "https://www.nike.com/es/t/kobe-ad-protro-zapatillas-de-baloncesto-N0qKeqfm/IO8233-001", precio_actual: 149.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15" }, // 15-dic: 4 tallas en Nike ES
+    ],
+  },
+
+  // NIKE KOBE 3 LOW PROTRO
+  {
+    id: "nike-kobe-3-low-protro",
+    slug: "nike-kobe-3-low-protro",
+    marca: "Nike",
+    modelo: "Kobe 3 Low Protro",
+    generacion: 3,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    signature_player: "Kobe Bryant",
+    tecnologia_clave: ["Air Zoom Strobel", "Cushlon 3.0", "Tracción multidireccional"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 380, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "estrecha",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 8, respuesta: 8,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 8, ventilacion: 7,
+    },
+    categoria_principal: "responsive",
+    tags: ["signature", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [60, 90],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La versión baja de la Kobe 3, con Air Zoom Strobel de longitud completa y Cushlon 3.0. The Hoops Geek (8,1) alaba el rebote y la flexibilidad, y critica un agarre irregular.",
+    pros: ["Cushlon con mucho rebote", "Malla flexible y cómoda", "Aguanta bien en la calle"],
+    contras: ["Agarre irregular: pide limpiar la suela", "Antepié estrecho", "Precio alto"],
+    veredicto: "Para escoltas que quieren una Kobe retro renovada y alternan pabellón y calle. Con pie ancho, media talla más o la versión alta.",
+    imagen_principal: "/shoes/nike-kobe-3-low-protro.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/nike-kobe-3-low-protro/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 190, // 190 $ en EE. UU. (HoopsGeek); sin tarifa en euros comprobada
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-nike-kobe-3-low-proto-pure-platinum.html", precio_actual: 169.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: Pure Platinum, 4 tallas (40 a 44,5)
+    ],
+  },
+
+  // PUMA SCOOT ZEROS II
+  {
+    id: "puma-scoot-zeros-2",
+    slug: "puma-scoot-zeros-2",
+    marca: "Puma",
+    modelo: "Scoot Zeros II",
+    generacion: 2,
+    año_lanzamiento: 2025,
+    genero: "unisex",
+    signature_player: "Scoot Henderson",
+    tecnologia_clave: ["Mediasuela de espuma Puma", "Suela de goma"],
+    predecesor_id: "puma-scoot-zeros",
+    sucesor_id: "puma-scoot-zeros-3",
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 6, respuesta: 7,
+      soporte_lateral: 8, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 2, ventilacion: 6,
+    },
+    categoria_principal: "traction-king",
+    tags: ["signature", "low-top"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 85],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La segunda zapatilla de Scoot Henderson mejora sobre todo el agarre respecto a la primera. The Hoops Geek le da un 8,2.",
+    pros: ["Agarre firme y constante", "Buena sujeción en desplazamientos laterales", "Muy rebajada"],
+    contras: ["Materiales que se notan baratos", "Amortiguación algo rígida", "No sirve para la calle"],
+    veredicto: "Para bases rápidos de pabellón que quieren agarre y sujeción por poco dinero.",
+    imagen_principal: "/shoes/puma-scoot-zeros-2.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/puma-scoot-zero-2/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 110, // 109,99 $ en EE. UU. (HoopsGeek); FuikaOmar la tacha desde 124,90
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-puma-scoot-zeros-2-vn.html", precio_actual: 59.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: VN, 5 tallas
+    ],
+  },
+
+  // LI-NING JB 2
+  {
+    id: "lining-jb-2",
+    slug: "lining-jb-2",
+    marca: "Li-Ning",
+    modelo: "JB 2",
+    generacion: 2,
+    año_lanzamiento: 2024,
+    genero: "unisex",
+    signature_player: "Jimmy Butler",
+    tecnologia_clave: ["Espuma Li-Ning BOOM", "Placa de fibra de carbono"],
+    predecesor_id: null,
+    sucesor_id: "lining-jb4",
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "synthetic",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 9, respuesta: 8,
+      soporte_lateral: 7, estabilidad: 6, peso_score: 7,
+      durabilidad_outdoor: 2, ventilacion: 6,
+    },
+    categoria_principal: "cushion-focused",
+    tags: ["signature", "low-top", "china-brand", "cushion"],
+    ideal_para: {
+      posiciones: ["escolta", "alero"],
+      peso_jugador_kg: [65, 95],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La segunda de Jimmy Butler: espuma BOOM muy cómoda, placa de carbono y goma pegajosa. The Hoops Geek le da un 8,4.",
+    pros: ["Amortiguación BOOM sobresaliente", "Agarre bueno en pista limpia", "Rebajada en FuikaOmar"],
+    contras: ["Lengüeta fina", "Estabilidad mejorable", "Poco apta para la calle"],
+    veredicto: "Para quien busca mucha comodidad en pabellón y puede encontrar su talla.",
+    imagen_principal: "/shoes/lining-jb-2.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/li-ning-jb-2/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 170, // Precio tachado de FuikaOmar
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-li-ning-jimmy-butler-jb-2-retro-jersey.html", precio_actual: 99.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: Retro Jersey, 4 tallas
+    ],
+  },
+
+  // 361° AG 7
+  {
+    id: "361-ag-7",
+    slug: "361-ag-7",
+    marca: "361°",
+    modelo: "AG 7",
+    generacion: 7,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    signature_player: "Aaron Gordon",
+    tecnologia_clave: ["Mediasuela ENRG-X PLUS", "Placa antitorsión de nailon", "Goma Diamond Grip"],
+    predecesor_id: "361-ag-6",
+    sucesor_id: null,
+    peso_real_g: 380, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 6, respuesta: 8,
+      soporte_lateral: 9, estabilidad: 8, peso_score: 7,
+      durabilidad_outdoor: 7, ventilacion: 6,
+    },
+    categoria_principal: "traction-king",
+    tags: ["signature", "low-top", "china-brand", "outdoor"],
+    ideal_para: {
+      posiciones: ["escolta", "alero"],
+      peso_jugador_kg: [60, 95],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La séptima de Aaron Gordon: goma Diamond Grip muy duradera, placa antitorsión y mucha sujeción. WearTesters le da un 8/10, dentro y fuera.",
+    pros: ["Agarre excelente, también con polvo", "Mucha sujeción sin perder movilidad", "Sirve para la calle"],
+    contras: ["Protección de impacto normal", "Materiales sencillos", "Se envía desde fuera de la UE"],
+    veredicto: "Muy completa por su precio para escoltas y aleros que también juegan en la calle. Cuenta el IVA de importación.",
+    imagen_principal: "/shoes/361-ag-7.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "weartesters", url: "https://weartesters.com/361-ag7-performance-review/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 99, // Tarifa en 361sport.com
+    links_compra: [
+      { tienda: "361sport", url: "https://361sport.com/es-es/products/ag-7-ag-ion", precio_actual: 99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15", nota: "Envía desde fuera de la UE y sin IOSS: el IVA (21%) y la gestión de aduana los pagas al recibir, aparte del precio." }, // 15-dic: 12 tallas
+    ],
+  },
+
+  // 361° BIOSPEED BB 2
+  {
+    id: "361-biospeed-bb-2",
+    slug: "361-biospeed-bb-2",
+    marca: "361°",
+    modelo: "BIOSPEED BB 2",
+    generacion: 2,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    tecnologia_clave: ["Espuma supercrítica CQT QU!K", "Placa de carbono QU!KBONE-DYN", "Empeine tejido"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 350, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "woven",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 9, respuesta: 9,
+      soporte_lateral: 8, estabilidad: 8, peso_score: 8,
+      durabilidad_outdoor: 6, ventilacion: 8,
+    },
+    categoria_principal: "balanced",
+    tags: ["china-brand", "low-top", "ligera"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 90],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Espuma supercrítica, placa de carbono y empeine tejido en una zapatilla ligera. The Hoops Geek le da un 8,8 y WearTesters un 9/10.",
+    pros: ["Agarre muy bueno en pista, también con polvo", "Amortiguación equilibrada entre protección y tacto", "Ligera, con buena sujeción y transpiración"],
+    contras: ["Ajuste ceñido: con pie muy ancho, media talla más", "La lengüeta puede doblarse", "Se envía desde fuera de la UE"],
+    veredicto: "De lo mejor de las marcas chinas para bases y escoltas. Cuenta el IVA de importación.",
+    imagen_principal: "/shoes/361-biospeed-bb-2.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/361-biospeed-bb-2/" },
+      { tipo: "weartesters", url: "https://weartesters.com/361-biospeed-bb-2-performance-review/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 159, // Tarifa en 361sport.com
+    links_compra: [
+      { tienda: "361sport", url: "https://361sport.com/es-es/products/biospeed-bb-2-i-can", precio_actual: 159, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15", nota: "Envía desde fuera de la UE y sin IOSS: el IVA (21%) y la gestión de aduana los pagas al recibir, aparte del precio." }, // 15-dic: 10 tallas
+    ],
+  },
+
+  // ADIDAS CRAZY ENERGY
+  {
+    id: "adidas-crazy-energy",
+    slug: "adidas-crazy-energy",
+    marca: "Adidas",
+    modelo: "Crazy Energy",
+    generacion: 1,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    tecnologia_clave: ["Lightstrike", "Empeine textil"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 385, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 7, amortiguacion: 7, respuesta: 7,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["low-top", "moderna"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 90],
+      estilos: ["equilibrado", "explosivo"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La versión sencilla de la familia Crazy Energy: mediasuela Lightstrike, empeine textil y cordones para ajustar la sujeción. Todavía sin reseñas de rendimiento.",
+    pros: ["Lightstrike ligera y con respuesta", "Muchas tallas en adidas.es", "Precio contenido"],
+    contras: ["Sin reseñas: la nota es una estimación", "Sin Lightstrike Pro, a diferencia de la Crazy Energy +", "Peso sin publicar"],
+    veredicto: "Una zapatilla de equipo correcta para quien empieza. La nota es una estimación a partir de las especificaciones de adidas.",
+    imagen_principal: "/shoes/adidas-crazy-energy.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.adidas.es/crazy-energy/LC1651.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 110, // Tarifa en adidas.es
+    links_compra: [
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fcrazy-energy%2FLC1651.html", precio_actual: 110, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 16 tallas en la página
+    ],
+  },
+
+  // ADIDAS CRAZY ENERGY +
+  {
+    id: "adidas-crazy-energy-plus",
+    slug: "adidas-crazy-energy-plus",
+    marca: "Adidas",
+    modelo: "Crazy Energy +",
+    generacion: 1,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    tecnologia_clave: ["LightstrikePro", "Empeine textil", "Suela de goma resistente"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 370, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 8, respuesta: 8,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 7,
+      durabilidad_outdoor: 5, ventilacion: 7,
+    },
+    categoria_principal: "responsive",
+    tags: ["low-top", "moderna"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 90],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La Crazy Energy con mediasuela LightstrikePro, empeine textil transpirable y suela de goma resistente. Todavía sin reseñas de rendimiento.",
+    pros: ["LightstrikePro ligera y reactiva", "Empeine transpirable y flexible", "Muchas tallas en adidas.es"],
+    contras: ["Sin reseñas: la nota es una estimación", "Precio alto frente a la Crazy Energy normal", "Peso sin publicar"],
+    veredicto: "Para guards que quieren la espuma buena de adidas sin ir a una signature. Nota estimada.",
+    imagen_principal: "/shoes/adidas-crazy-energy-plus.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.adidas.es/zapatilla-crazy-energy-_/KI4106.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 150, // Tarifa en adidas.es
+    links_compra: [
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-crazy-energy-_%2FKI4106.html", precio_actual: 150, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 25 tallas en la página
+    ],
+  },
+
+  // SKECHERS SKX FULL COURT PRESS
+  {
+    id: "skechers-skx-full-court-press",
+    slug: "skechers-skx-full-court-press",
+    marca: "Skechers",
+    modelo: "SKX Full Court Press",
+    generacion: 1,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    tecnologia_clave: ["Suela de goma Goodyear", "Refuerzo lateral de TPU", "Skechers Move Foam"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 390, // ESTIMADO: sin peso publicado
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 7, respuesta: 7,
+      soporte_lateral: 7, estabilidad: 7, peso_score: 6,
+      durabilidad_outdoor: 6, ventilacion: 7,
+    },
+    categoria_principal: "balanced",
+    tags: ["low-top", "value"],
+    ideal_para: {
+      posiciones: ["escolta", "alero"],
+      peso_jugador_kg: [60, 95],
+      estilos: ["equilibrado", "potente"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Zapatilla baja de Skechers con suela de goma Goodyear en espiga, refuerzo de TPU que envuelve la mediasuela y malla transpirable. Todavía sin reseñas independientes.",
+    pros: ["Goma Goodyear pensada para frenar y cambiar de dirección", "Muchas tallas y rebajada en FuikaOmar", "Refuerzo lateral de TPU"],
+    contras: ["Sin reseñas: la nota es una estimación", "Peso sin publicar", "Espuma menos conocida que las de las grandes marcas"],
+    veredicto: "Alternativa distinta para quien quiere sujeción sin pagar precio de signature. Nota estimada.",
+    imagen_principal: "/shoes/skechers-skx-full-court-press.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.skechers.com/skx-full-court-press/253035.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 120, // Precio tachado de FuikaOmar
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-skechers-skx-full-court-press-blanca.html", precio_actual: 79.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: blanca, 7 tallas
+    ],
+  },
+
   // PUMA MB WORLD.01: línea nueva de LaMelo Ball, sin reseñas; nota estimada
   {
     id: "puma-mb-world-01",
@@ -5800,7 +6419,7 @@ const _rawZapatillas: Zapatilla[] = [
     // predecesor_id NULL A PROPOSITO: su predecesora es la Scoot Zeros II, que NO esta en
     // catalogo. Encadenarla a la gen 1 seria mentir sobre la generacion (mismo criterio
     // que se aplico a la 361 Joker 2 GT en la s39).
-    predecesor_id: null,
+    predecesor_id: "puma-scoot-zeros-2",
     sucesor_id: null,
 
     // Peso ESTIMADO: anclado a los 310 g verificados de la Scoot Zeros gen 1, que ya era
@@ -7026,7 +7645,7 @@ const _rawZapatillas: Zapatilla[] = [
     signature_player: "Scoot Henderson",
     tecnologia_clave: ["ProFoam EVA", "herringbone"],
     predecesor_id: null,
-    sucesor_id: null,
+    sucesor_id: "puma-scoot-zeros-2",
     peso_real_g: 310,
     altura: "low",
     horma: "normal",
@@ -16013,7 +16632,7 @@ const _rawZapatillas: Zapatilla[] = [
     genero: "unisex",
     tecnologia_clave: ["Diseño basado en jugadoras WNBA", "Perfil bajo (court feel)", "Drop-in Cushlon 3.0 midsole", "Exterior foam layer", "Rubber herringbone traction"],
     predecesor_id: null,
-    sucesor_id: null,
+    sucesor_id: "jordan-heir-series-2",
     peso_real_g: 320,
     altura: "low",
     horma: "estrecha",
@@ -16579,7 +17198,7 @@ const _rawZapatillas: Zapatilla[] = [
     signature_player: "Aaron Gordon",
     tecnologia_clave: ["Suela Diamond Grip", "Zonas de rebote Soaring Area en antepié", "Mediasuela C-Flow", "Chasis TPU anti-torsión 3D"],
     predecesor_id: null,
-    sucesor_id: null,
+    sucesor_id: "361-ag-7",
 
     // ⚠ Peso ESTIMADO: 361sport.com no publica el dato en la ficha del
     // producto, y es línea nueva (sin AG 5 en catálogo del que partir).
