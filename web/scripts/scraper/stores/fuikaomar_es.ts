@@ -60,9 +60,10 @@ export const fuikaomar_es: StoreScraper = {
             titulo: document.title || "",
             ld: lds.join(" "),
             // PrestaShop solo pinta las combinaciones con stock («8´5 US - 41 EUR»).
+            // Tema de dic-2026: el texto va en el title de .fko-size-option.
             tallas: Array.prototype.slice
-              .call(document.querySelectorAll(".product-variants .radio-label, .product-variants option"))
-              .map(function (e) { return (e.textContent || "").trim(); }),
+              .call(document.querySelectorAll(".fko-size-variant .fko-size-option, .product-variants .radio-label, .product-variants option"))
+              .map(function (e) { return (e.getAttribute("title") || e.textContent || "").trim(); }),
           };
         })()`
       ) as { precio: string | null; ogTitulo: string | null; h1: string; titulo: string; ld: string; tallas: string[] };
