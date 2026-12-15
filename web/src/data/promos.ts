@@ -727,6 +727,37 @@ export const PROMOS: Promo[] = [
     nota: "Del 22 al 29 de noviembre · condiciones en la web de El Corte Inglés",
     color: "#7cb342",
   },
+  {
+    id: "aliexpress-ofertas-nieve-2026-12",
+    tienda: "aliexpress",
+    tiendaLabel: "AliExpress",
+    titulo: "Ofertas de nieve",
+    // Correo de Awin del 11-dic: del 15 al 18 de diciembre, pedidos enviados a España.
+    desde: "2026-12-15T00:00:00+01:00",
+    hasta: "2026-12-18T23:59:59+01:00",
+    codigos: [
+      { code: "SNES02", descuento: 2, minCompra: 19 },
+      { code: "SNES07", descuento: 7, minCompra: 59 },
+      { code: "SNES13", descuento: 13, minCompra: 109 },
+      { code: "SNES29", descuento: 29, minCompra: 239 },
+      { code: "SNES39", descuento: 39, minCompra: 329 },
+    ],
+    nota: "Solo en productos con la etiqueta «Promo» · pedidos enviados a España · no acumulable",
+    color: "#ff4747",
+  },
+  {
+    id: "snipes-rebajas-invierno-2027-01",
+    tienda: "snipes_eu",
+    tiendaLabel: "Snipes",
+    titulo: "Rebajas de invierno",
+    // Correo de Awin del 2-dic (España): del 7-ene al 7-feb de 2027.
+    desde: "2027-01-07T00:00:00+01:00",
+    hasta: "2027-02-07T23:59:59+01:00",
+    url: "https://www.awin1.com/cread.php?awinmid=122628&awinaffid=2908587&ued=https%3A%2F%2Fwww.snipes.com%2Fes-es%2Fc%2Fsale-660",
+    descuentoTexto: "hasta 70% en selección",
+    nota: "Del 7 de enero al 7 de febrero · artículos seleccionados",
+    color: "#ff8a3d",
+  },
 ];
 
 /** Promos activas a una fecha dada (por defecto, ahora). */

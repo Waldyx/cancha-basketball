@@ -1772,7 +1772,7 @@ const _rawZapatillas: Zapatilla[] = [
     precio_msrp_eur: 160,
     links_compra: [
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-harden-volume-9-jr2506-1001051705-p", precio_actual: 103.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-harden-volume-9%2FJS1304.html", precio_actual: 88, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: 28 tallas en este color en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-harden-volume-9%2FJS1304.html", precio_actual: 160, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: sin rebaja; 28 tallas
       { tienda: "amazon_es", url: "https://www.amazon.es/adidas-Harden-JR2506-Zapatillas-baloncesto/dp/B0DTTMXG36?tag=canchazapa-21", precio_actual: 285.72, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: sin buybox: solo un vendedor externo (reventa)
     ],
   },
@@ -2223,6 +2223,103 @@ const _rawZapatillas: Zapatilla[] = [
     precio_msrp_eur: 120, // 119,99 $ en EE. UU. según HoopsGeek; sin tarifa en euros comprobada
     links_compra: [
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-under-armour-curry-fox-1-gmr.html", precio_actual: 84.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-22" }, // 22-nov: GMR con 7 tallas (41 a 45); Royal, Reign Rose y Banzitos tienen 5
+    ],
+  },
+
+  // ADIDAS HARDEN VOL 11: sin reseñas; nota estimada
+  {
+    id: "adidas-harden-vol-11",
+    slug: "adidas-harden-vol-11",
+    marca: "Adidas",
+    modelo: "Harden Vol 11",
+    generacion: 11,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    signature_player: "James Harden",
+    tecnologia_clave: ["LightstrikePro", "Boost+", "Refuerzo Lightstrike", "Suela de goma"],
+    predecesor_id: "adidas-harden-vol-10",
+    sucesor_id: null,
+    peso_real_g: 445, // Ficha de adidas.es (no dice la talla)
+    altura: "mid",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 8, amortiguacion: 8, respuesta: 8,
+      soporte_lateral: 8, estabilidad: 8, peso_score: 4,
+      durabilidad_outdoor: 5, ventilacion: 6,
+    },
+    categoria_principal: "responsive",
+    tags: ["signature", "guard"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [60, 95],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La undécima de James Harden combina LightstrikePro y Boost+ con un armazón de paneles ondulados y suela de goma. Todavía sin reseñas de rendimiento.",
+    pros: ["Doble espuma: LightstrikePro y Boost+", "Horma clásica con sujeción firme, según adidas", "A la venta en adidas y FuikaOmar"],
+    contras: ["Sin reseñas: la nota es una estimación", "445 g según adidas, más pesada que la Vol 10", "Precio de lanzamiento alto"],
+    veredicto: "Para bases y escoltas fieles a la línea Harden. La nota es una estimación a partir de las especificaciones de adidas; la revisaremos cuando WearTesters o HoopsGeek la analicen.",
+    imagen_principal: "/shoes/adidas-harden-vol-11.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "evaluacion-propia", url: "https://www.adidas.es/zapatilla-de-baloncesto-harden-volume-11/HQ5398.html" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 160, // Tarifa en adidas.es
+    links_compra: [
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-de-baloncesto-harden-volume-11%2FHQ5398.html", precio_actual: 160, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" },
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-harden-vol-11-lucid-blue.html", precio_actual: 149.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: Lucid Blue, 5 tallas (42 2/3 a 45 1/3)
+    ],
+  },
+
+  // UA CURRY SPAWN FLOTRO: HoopsGeek 8,4 (4 reseñas)
+  {
+    id: "ua-curry-spawn-flotro",
+    slug: "ua-curry-spawn-flotro",
+    marca: "Under Armour",
+    modelo: "Curry Spawn FloTro",
+    generacion: 1,
+    año_lanzamiento: 2023,
+    genero: "unisex",
+    signature_player: "Stephen Curry",
+    tecnologia_clave: ["Flow foam midsole", "Flow rubber outsole"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 380, // ESTIMADO: sin dato publicado
+    altura: "mid",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 10, amortiguacion: 7, respuesta: 8,
+      soporte_lateral: 8, estabilidad: 8, peso_score: 7,
+      durabilidad_outdoor: 2, ventilacion: 5,
+    },
+    categoria_principal: "responsive",
+    tags: ["signature", "guard"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [60, 95],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Versión con suela Flow de la Spawn de Curry: agarre sobresaliente en pista limpia, mediasuela Flow con mucho tacto y empeine cómodo. HoopsGeek le da un 8,4.",
+    pros: ["Agarre sobresaliente en pista limpia", "Respuesta viva, cerca del suelo", "Rebajada en FuikaOmar con muchas tallas"],
+    contras: ["No sirve para jugar en la calle", "Los materiales dan calor", "El rebote es limitado"],
+    veredicto: "Para bases rápidos de pabellón que priorizan el agarre y quieren gastar menos que en una Curry principal.",
+    imagen_principal: "/shoes/ua-curry-spawn-flotro.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/under-armour-curry-spawn-flotro/" },
+    ],
+    ultima_actualizacion: "2026-12-15",
+    precio_msrp_eur: 130, // 129,99 $ en EE. UU. (HoopsGeek); sin tarifa en euros comprobada
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-under-armour-curry-spawn-flotro-rileys-choice.html", precio_actual: 79.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: Riley's Choice, 7 tallas
     ],
   },
 
@@ -3310,7 +3407,7 @@ const _rawZapatillas: Zapatilla[] = [
     links_compra: [
       { tienda: "decathlon", url: "https://www.awin1.com/cread.php?awinmid=105405&awinaffid=2908587&ued=https%3A%2F%2Fwww.decathlon.es%2Fes%2Fp%2Fzapatillas-de-baloncesto-adulto-anthony-edwards-1-low-blanco-y-negro%2F373647%2Fm9007177", precio_actual: 89.99, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
       { tienda: "snipes_eu", url: "https://www.awin1.com/cread.php?awinmid=122628&awinaffid=2908587&ued=https%3A%2F%2Fwww.snipes.com%2Fes-es%2Fp%2Fadidas-originals-zapatilla-de-baloncesto-anthony-edwards-1-plata-41674", precio_actual: 70, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-05-31" }, // w17 18-sep: es otra variante (corte o segmento)
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-anthony-edwards-1-low%2FJQ6133.html", precio_actual: 71.5, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: 18 tallas en este color en adidas.es; vuelve a ser visible
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-anthony-edwards-1-low%2FJQ6133.html", precio_actual: 71.5, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 18 tallas
       { tienda: "amazon_es", url: "https://www.amazon.es/dp/B0FJ4WKCND?tag=canchazapa-21", precio_actual: 58.99, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-08-06" },
       { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-ae-1-low-trainers-amarillo-143701.html", precio_actual: 60.50, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-anthony-edwards-1-mid-preloved-purple.html", precio_actual: 84.90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-09-21" }, // w24 21-sep: MID confirmado por titulo (SKU JI0424, MSRP 139,99 de la Mid; la Low es JQ6140/109,99)
@@ -3925,7 +4022,7 @@ const _rawZapatillas: Zapatilla[] = [
     links_compra: [
       { tienda: "elcorteingles_es", url: "https://www.awin1.com/cread.php?awinmid=13075&awinaffid=2908587&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fdeportes%2FA55591290%2F", precio_actual: 90.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-29" },
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-anthony-edwards-2-kj4228-1001075419-p", precio_actual: 83.84, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-08" },
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-anthony-edwards-2%2FJS3508.html", precio_actual: 65, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: 27 tallas en este color en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-anthony-edwards-2%2FJS3508.html", precio_actual: 65, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 27 tallas
       { tienda: "amazon_es", url: "https://www.amazon.es/adidas-Anthony-EDWARDS-OOT82-Zapatillas/dp/B0FRMZ5MMH?tag=canchazapa-21", precio_actual: 130, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" },
       { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-anthony-edwards-2-rosa-negro-rojo-162864.html", precio_actual: 91, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
     ],
@@ -3985,7 +4082,7 @@ const _rawZapatillas: Zapatilla[] = [
       { tienda: "elcorteingles_es", url: "https://www.awin1.com/cread.php?awinmid=13075&awinaffid=2908587&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fdeportes%2FA55591075%2F", precio_actual: 69.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-29" },
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-believe-that-1-jq9475-1001111484-p", precio_actual: 69.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
       { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-believe-that-1-negro-naraci-supcol-176218.html", precio_actual: 75, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-believe-that-1%2FJQ9475.html", precio_actual: 100, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: 25 tallas en este color en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-believe-that-1%2FJQ9475.html", precio_actual: 100, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 25 tallas
       { tienda: "amazon_es", url: "https://www.amazon.es/s?k=adidas+believe+that+1+baloncesto&tag=canchazapa-21", precio_actual: 100, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-11-02" },
     ],
   },
@@ -4214,7 +4311,7 @@ const _rawZapatillas: Zapatilla[] = [
     ultima_actualizacion: "2026-06-12",
     precio_msrp_eur: 100, // 21-oct: «Precio original» en adidas.es
     links_compra: [
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-ninos-anthony-edwards-2%2FJR9377.html", precio_actual: 70, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: agotada en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-ninos-anthony-edwards-2%2FJR9377.html", precio_actual: 70, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: la ficha ya no existe en adidas.es
       { tienda: "amazon_es", url: "https://www.amazon.es/s?k=adidas+ae+2+nino+baloncesto&tag=canchazapa-21", precio_actual: 75, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-09-11" },
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-anthony-edwards-2-vday-junior.html", precio_actual: 99.90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: VDay Junior, tallas 35,5 / 36 / 39 1/3
       { tienda: "elcorteingles_es", url: "https://www.awin1.com/cread.php?awinmid=13075&awinaffid=2908587&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fdeportes%2FA55590837-blanco-pr-zapatillas-de-baloncesto-de-ninos-anthony-edwards-2-j-adidas%2F", precio_actual: 69.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: AE 2 J, tallas 35,5 a 38 2/3
@@ -5018,6 +5115,7 @@ const _rawZapatillas: Zapatilla[] = [
     ],
     ultima_actualizacion: "2026-05-29",
 
+    oculto: true, // 15-dic: agotada en El Corte Inglés y Atmósfera
     precio_msrp_eur: 75,
     links_compra: [
       { tienda: "elcorteingles_es", url: "https://www.awin1.com/cread.php?awinmid=13075&awinaffid=2908587&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fdeportes%2FA57852230%2F", precio_actual: 74.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-09-23" }, // 2026-09-23: "De Adulto", mid. OJO solo 2 de 16 tallas reales (43 y 45). Verificado por w27
@@ -5626,10 +5724,7 @@ const _rawZapatillas: Zapatilla[] = [
     predecesor_id: "nike-lebron-23",
     sucesor_id: null,
 
-    // TODO peso/drop son ESTIMADOS (la altura NO: low-top segun Nick DePaula, oct-2026): la zapatilla NO ha salido (17-nov-2026) y no
-    // existe ninguna medicion. Nike AFIRMA que es "la mas ligera de la saga"; la saga en
-    // catalogo va de 440 g (LeBron 21) a 455 (LeBron 23), asi que la estimacion se pone
-    // por debajo de esas. Es una afirmacion de MARCA, no un dato: revisar al lanzamiento.
+    // peso y drop ESTIMADOS: ni Nike ni WearTesters publican el peso.
     peso_real_g: 415,
     altura: "low",
     horma: "ancha",
@@ -5638,13 +5733,13 @@ const _rawZapatillas: Zapatilla[] = [
     material_superior: "knit",
 
     puntuaciones: {
-      traccion: 8,
+      traccion: 9,
       amortiguacion: 9,
       respuesta: 7,
       soporte_lateral: 9,
       estabilidad: 8,
       peso_score: 5,
-      durabilidad_outdoor: 5,
+      durabilidad_outdoor: 4,
       ventilacion: 6,
     },
     categoria_principal: "cushion-focused",
@@ -5661,31 +5756,32 @@ const _rawZapatillas: Zapatilla[] = [
     },
 
     resumen:
-      "La 24 de LeBron sale el 17 de noviembre de 2026 y estrena un material de empeine llamado KingKnit, de textura escamada. Según Nike, lleva una entresuela React de longitud completa tipo drop-in con unidades Air Zoom en antepié y talón, y es la más ligera de la historia de la saga: una afirmación de la marca, todavía sin medición independiente que la respalde.",
+      "La 24 de LeBron es baja y ligera, con empeine KingKnit, mediasuela interior React extraíble y Air Zoom. WearTesters le da un 9/10 por agarre, amortiguación y sujeción. En España todavía no se puede comprar: Nike la marca como «Próximamente».",
     pros: [
-      "Nike la anuncia como la más ligera de la saga, que arrastra 20 años de zapatillas pesadas",
-      "KingKnit: material de empeine nuevo, no un reciclado de la 23",
-      "La línea LeBron es de las pocas pensadas de verdad para jugadores grandes",
+      "Muy buen agarre en pista, también con polvo",
+      "Amortiguación cómoda y con respuesta",
+      "Empeine KingKnit flexible y resistente, con buena sujeción",
+      "Apta para pie ancho",
     ],
     contras: [
-      "NO HA SALIDO: todos los datos de esta ficha son estimaciones o afirmaciones de Nike",
-      "Su precio de lanzamiento la coloca en lo más caro del mercado",
-      "La saga nunca ha destacado en durabilidad de exterior ni en ventilación",
+      "No está pensada para jugar en la calle",
+      "Los cordones pueden presionar en algún punto",
+      "Precio de gama alta y aún sin venta en España",
     ],
     veredicto:
-      "Ficha de posicionamiento: sale el 17-nov-2026 y hasta entonces no hay nada medido. Lo único sólido es la fecha y lo que Nike declara: KingKnit, React drop-in con Air Zoom en antepié y talón, y la promesa de la LeBron más ligera. Peso, drop y las ocho puntuaciones son ESTIMACIONES ancladas a la LeBron 23; se actualizan cuando salga y alguien la mida. No compres a ciegas por esta ficha.",
+      "Para aleros y jugadores interiores que juegan en pabellón y quieren protección sin un zapato pesado. Falta que Nike abra la venta en España y que alguien publique su peso.",
 
     imagen_principal: "/shoes/nike-lebron-24.webp",
     imagenes: [],
 
     fuentes: [
+      { tipo: "weartesters", url: "https://weartesters.com/nike-lebron-24-performance-review/" },
       { tipo: "evaluacion-propia", url: "https://about.nike.com/en-GB/newsroom/releases/nike-and-lebron-james-help-players-level-up-with-the-lebron-24-his-lightest-game-shoe-ever" },
     ],
-    ultima_actualizacion: "2026-11-02",
+    ultima_actualizacion: "2026-12-15",
 
     proximamente: true,
-    // 200 $ de lanzamiento. Tarifa en EUR sin publicar a 2-nov (la LeBron XXIII esta a 199,99 en Nike ES): confirmar el 17-nov.
-    precio_msrp_eur: 200,
+    precio_msrp_eur: 179.99, // Nike ES: 179,99 (ediciones especiales 199,99)
     links_compra: [],
   },
 
@@ -6741,7 +6837,7 @@ const _rawZapatillas: Zapatilla[] = [
     signature_player: "James Harden",
     tecnologia_clave: ["Light BOOST de longitud completa", "Lightstrike (borde)", "herringbone outsole", "mesh upper"],
     predecesor_id: "adidas-harden-vol-9",
-    sucesor_id: null,
+    sucesor_id: "adidas-harden-vol-11",
 
     peso_real_g: 434,
     altura: "low",
@@ -6800,7 +6896,7 @@ const _rawZapatillas: Zapatilla[] = [
     precio_msrp_eur: 159.99,
     links_compra: [
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-harden-volume-10-jq9422-1001111481-p", precio_actual: 94.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-harden-volume-10%2FKH9153.html", precio_actual: 88, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: precio de adidas.es; tallas sin contar (una sola referencia)
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-harden-volume-10%2FKH9153.html", precio_actual: 160, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: sin rebaja; 28 tallas
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-harden-vol-10-aquamarine.html", precio_actual: 149.90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-18" },
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-harden-vol-10-joker.html", precio_actual: 119.90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: Joker, 4 tallas
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-harden-volume-10-ki1605-1001135121-p", precio_actual: 107.19, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: KI1605, 10 tallas
@@ -8458,7 +8554,7 @@ const _rawZapatillas: Zapatilla[] = [
     precio_msrp_eur: 65, // 21-oct: «Precio original» en adidas.es
     links_compra: [
       { tienda: "amazon_es", url: "https://www.amazon.es/dp/B0F1XG42NZ?tag=canchazapa-21", precio_actual: 35.75, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-20" }, // 20-oct: re-verificado
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-own-the-game-3%2FIF4566.html", precio_actual: 42.25, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: precio de adidas.es; tallas sin contar (una sola referencia)
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-own-the-game-3%2FIF4566.html", precio_actual: 39, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" },
       { tienda: "amazon_es", url: "https://www.amazon.es/s?k=adidas+ownthegame+2+baloncesto&tag=canchazapa-21", precio_actual: 39.00, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-10-22" }, // 22-oct: buscaba la OwnTheGame 2; la ficha ya tiene su /dp/
     ],
   },
@@ -9726,9 +9822,9 @@ const _rawZapatillas: Zapatilla[] = [
     ],
     ultima_actualizacion: "2026-05-29",
 
-    oculto: true, // 8-nov: menos de 4 tallas en su única afiliada
     precio_msrp_eur: 160,
     links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-harden-vol-8-purple-burst.html", precio_actual: 84.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: Purple Burst, 5 tallas
       { tienda: "amazon_es", url: "https://www.amazon.es/s?k=adidas+harden+vol+8+baloncesto&tag=canchazapa-21", precio_actual: 80, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-05-28" },
       { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-harden-volume-8-rojo-109405.html", precio_actual: 76.78, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
     ],
@@ -10122,7 +10218,7 @@ const _rawZapatillas: Zapatilla[] = [
     precio_msrp_eur: 90, // 21-oct: «Precio original» en adidas.es
     links_compra: [
       { tienda: "decathlon", url: "https://www.awin1.com/cread.php?awinmid=105405&awinaffid=2908587&ued=https%3A%2F%2Fwww.decathlon.es%2Fes%2Fp%2Fzapatillas-de-baloncesto-adulto-adidas-dame-x-gris-plateado%2F373766%2Fm8998618", precio_actual: 33.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21", nota: "Solo queda la talla 47 1/3" },
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-dame-x%2FKI5949.html", precio_actual: 58.5, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: 19 tallas en este color en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-dame-x%2FKI5949.html", precio_actual: 45, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 20 tallas
       { tienda: "amazon_es", url: "https://www.amazon.es/dp/B0FCD64VTF?tag=canchazapa-21", precio_actual: 90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-08-06" },
       { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-dame-x-rosa-144325.html", precio_actual: 50.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
     ],
@@ -12518,7 +12614,7 @@ const _rawZapatillas: Zapatilla[] = [
     ultima_actualizacion: "2026-05-27",
     precio_msrp_eur: 140, // tarifa europea (sneakerjagers, la High, IF9675). Antes 100 sin fuente
     links_compra: [
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-forum-84-low-adv%2FFY7998.html", precio_actual: 120, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: agotada en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-forum-84-low-adv%2FFY7998.html", precio_actual: 120, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: la ficha ya no existe en adidas.es
       { tienda: "amazon_es", url: "https://www.amazon.es/dp/B0CH4875SK?tag=canchazapa-21", precio_actual: 165.06, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: Forum 84 HIGH (la búsqueda devolvía Low y Mid)
       { tienda: "amazon_es", url: "https://www.amazon.es/dp/B0CLW3R96Z?tag=canchazapa-21", precio_actual: 0, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-09-18" }, // w17 18-sep: es la Forum 84 LOW (lo habia resuelto el scraper)
     ],
@@ -14104,7 +14200,7 @@ const _rawZapatillas: Zapatilla[] = [
     precio_msrp_eur: 120, // 21-oct: «Precio original» en adidas.es
     links_compra: [
       { tienda: "decathlon", url: "https://www.awin1.com/cread.php?awinmid=105405&awinaffid=2908587&ued=https%3A%2F%2Fwww.decathlon.es%2Fes%2Fp%2Fzapatillas-de-baloncesto-adulto-d-o-n-issue-7-ice-spida-blanco%2F373782%2Fm9010565", precio_actual: 72.49, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-06-24" }, // Decathlon 17-sep: redirige a la categoria (ficha retirada)
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fd.o.n.-issue-7%2FJR9503.html", precio_actual: 74.4, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: 22 tallas en este color en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fd.o.n.-issue-7%2FJR9503.html", precio_actual: 74.4, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 22 tallas
       { tienda: "amazon_es", url: "https://www.amazon.es/adidas-N-Issue-JR9503-Talla/dp/B0GKLT9SNP?tag=canchazapa-21", precio_actual: 89, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-11-03" },
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-don-issue-7-all-star.html", precio_actual: 109.90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-18" },
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-don-issue-7-veaz-jr9502-1001064477-p", precio_actual: 78.11, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: JR9502, 4 tallas
@@ -14162,6 +14258,7 @@ const _rawZapatillas: Zapatilla[] = [
     imagenes: [],
     fuentes: [{ tipo: "evaluacion-propia" }],
     ultima_actualizacion: "2026-06-12",
+    oculto: true, // 15-dic: agotada en Forum; FuikaOmar solo tiene 1 talla junior
     precio_msrp_eur: 90,
     links_compra: [
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-ninos-don-issue-7-azne-jq6836-1001075090-p", precio_actual: 70.19, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-06-12" },
@@ -14223,7 +14320,7 @@ const _rawZapatillas: Zapatilla[] = [
     precio_msrp_eur: 120, // precio en adidas.es
     links_compra: [
       { tienda: "forumsport_es", url: "https://www.awin1.com/cread.php?awinmid=23805&awinaffid=2908587&ued=https%3A%2F%2Fwww.forumsport.com%2Fes-es%2Fadidas-zapatilla-baloncesto-don-issue-8-nars-ki9287-1001102096-p", precio_actual: 77.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // KI9287, 11 tallas
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-don-issue-8%2FKI9287.html", precio_actual: 120, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: 23 tallas en este color en adidas.es
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-don-issue-8%2FKI9287.html", precio_actual: 120, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" }, // 15-dic: 23 tallas
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-don-issue-8-panama.html", precio_actual: 119.90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // Panama, 5 tallas
     ],
   },
@@ -14725,7 +14822,7 @@ const _rawZapatillas: Zapatilla[] = [
     tecnologia_clave: ["Super BOOM drop-in de longitud completa, con una cápsula más blanda en el talón", "shank de fibra de carbono", "placa de TPU en el antepié con outrigger", "suela GCU de longitud completa"],
     predecesor_id: "lining-wade-808-5-ultra-v2",
     sucesor_id: null,
-    peso_real_g: 360, // ESTIMADO: sin dato publicado; el de la 808 5 Ultra V2 (WearTesters la describe como rápida y ligera)
+    peso_real_g: 322, // HoopsGeek
     altura: "low",
     horma: "normal",
     drop_mm: 8, // sin dato oficial
@@ -14733,7 +14830,7 @@ const _rawZapatillas: Zapatilla[] = [
     material_superior: "mesh+tpu",
     puntuaciones: {
       traccion: 10, amortiguacion: 10, respuesta: 9,
-      soporte_lateral: 9, estabilidad: 9, peso_score: 8,
+      soporte_lateral: 9, estabilidad: 9, peso_score: 9,
       durabilidad_outdoor: 6, ventilacion: 8,
     },
     categoria_principal: "cushion-focused",
@@ -14762,6 +14859,7 @@ const _rawZapatillas: Zapatilla[] = [
     imagen_principal: "/shoes/lining-wade-808-6-ultra.webp",
     imagenes: [],
     fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/li-ning-wade-808-6-ultra/" },
       { tipo: "weartesters", url: "https://weartesters.com/way-of-wade-808-6-ultra-performance-review/" },
     ],
     ultima_actualizacion: "2026-10-22",
@@ -14818,6 +14916,7 @@ const _rawZapatillas: Zapatilla[] = [
     imagen_principal: "/shoes/lining-wow-allcity-14-encore.webp",
     imagenes: [],
     fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/li-ning-way-of-wade-all-city-14-encore/" },
       { tipo: "weartesters", url: "https://weartesters.com/way-of-wade-all-city-14-encore-performance-review/" },
     ],
     ultima_actualizacion: "2026-10-22",
@@ -14848,7 +14947,7 @@ const _rawZapatillas: Zapatilla[] = [
     puntuaciones: {
       traccion: 9, amortiguacion: 8, respuesta: 8,
       soporte_lateral: 8, estabilidad: 9, peso_score: 8,
-      durabilidad_outdoor: 9, ventilacion: 7,
+      durabilidad_outdoor: 6, ventilacion: 7,
     },
     categoria_principal: "balanced",
     tags: ["signature", "value", "china-brand", "outdoor"],
@@ -14875,6 +14974,7 @@ const _rawZapatillas: Zapatilla[] = [
     imagen_principal: "/shoes/lining-wade-shadow-8.webp",
     imagenes: [],
     fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/li-ning-wade-shadow-8/" },
       { tipo: "weartesters", url: "https://weartesters.com/way-of-wade-shadow-8-performance-review/" },
     ],
     ultima_actualizacion: "2026-10-22",
@@ -16051,7 +16151,7 @@ const _rawZapatillas: Zapatilla[] = [
 
     peso_real_g: 369, // dato de Nike para la versión PF (UK 8, «approx. 368.5 g»); sin laboratorio
     altura: "low",
-    horma: "normal",
+    horma: "estrecha",
     drop_mm: 8, // HEREDADO de la Tatum 4, Nike no lo publica
     tipo_cierre: "cordones",
     material_superior: "mesh+synthetic",
@@ -16079,7 +16179,7 @@ const _rawZapatillas: Zapatilla[] = [
     },
 
     resumen:
-      "La quinta de Jayson Tatum mantiene la receta de la 4, Cushlon 3.0 con Air Zoom en el antepié, y estrena la primera correa de la línea: pasa bajo los cordones, sujeta la lengüeta y refuerza los cortes. Todavía sin reseñas de rendimiento.",
+      "La quinta de Jayson Tatum mantiene la receta de la 4, Cushlon 3.0 con Air Zoom en el antepié, y estrena la primera correa de la línea: pasa bajo los cordones, sujeta la lengüeta y refuerza los cortes. WearTesters destaca su amortiguación y su agarre, y avisa de que el mediopié puede apretar.",
     pros: [
       "Air Zoom en el antepié sobre Cushlon 3.0, la combinación que funcionó en la Tatum 4",
       "Correa de mediopié ajustable para una sujeción más firme",
@@ -16087,18 +16187,18 @@ const _rawZapatillas: Zapatilla[] = [
       "La vende El Corte Inglés, con todas las tallas de adulto habituales",
     ],
     contras: [
-      "Todavía SIN review de rendimiento publicada: la nota es una estimación",
-      "Falta comprobar cómo ajusta la correa en pies anchos",
-      "Su durabilidad en exterior está sin medir",
+      "El mediopié puede llegar a hacer daño: conviene probarla antes",
+      "Materiales sintéticos sencillos para su precio",
+      "Las suelas translúcidas cogen polvo: hay que limpiarlas",
     ],
     veredicto:
-      "Parece una evolución prudente de la Tatum 4 con más sujeción, pensada para aleros y escoltas. La nota es una estimación nuestra basada en su predecesora y en los datos de Nike; la revisaremos cuando WearTesters o HoopsGeek la analicen.",
+      "Buena opción para aleros y escoltas que quieren amortiguación y agarre, siempre que el ajuste del mediopié no les moleste.",
 
     imagen_principal: "/shoes/jordan-tatum-5.webp",
     imagenes: [],
 
-    fuentes: [{ tipo: "evaluacion-propia" }],
-    ultima_actualizacion: "2026-11-02",
+    fuentes: [{ tipo: "weartesters", url: "https://weartesters.com/jordan-tatum-5-performance-review/" }],
+    ultima_actualizacion: "2026-12-15",
 
     precio_msrp_eur: 129.99,
     links_compra: [
@@ -16314,12 +16414,13 @@ const _rawZapatillas: Zapatilla[] = [
     imagen_principal: "/shoes/nike-giannis-freak-8.webp",
     imagenes: [],
 
-    fuentes: [{ tipo: "evaluacion-propia" }],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/nike-giannis-freak-8/" },{ tipo: "evaluacion-propia" }],
     ultima_actualizacion: "2026-08-24",
     precio_msrp_eur: 114.99,
     links_compra: [
       { tienda: "elcorteingles_es", url: "https://www.awin1.com/cread.php?awinmid=13075&awinaffid=2908587&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fdeportes%2FA58884313-azul-pr-zapatillas-de-baloncesto-de-adulto-giannis-freak-8-nike%2F", precio_actual: 114.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-02" },
-      { tienda: "nike_es", url: "https://www.nike.com/es/t/giannis-freak-8-zapatillas-de-baloncesto-txvJ3CIi/JA1403-100", precio_actual: 114.99, disponible: false, tiene_afiliado: false, ultima_verificacion: "2026-11-02" },
+      { tienda: "nike_es", url: "https://www.nike.com/es/t/giannis-freak-8-zapatillas-de-baloncesto-UnMjh9X7/IQ7703-400", precio_actual: 114.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-12-15" }, // 15-dic: 17 tallas en Nike ES; El Corte Inglés agotada
       { tienda: "amazon_es", url: "https://www.amazon.es/s?k=nike+giannis+freak+8&tag=canchazapa-21", precio_actual: 114.99, disponible: false, tiene_afiliado: true, ultima_verificacion: "2026-08-24" },
       { tienda: "elcorteingles_es", url: "https://www.awin1.com/cread.php?awinmid=13075&awinaffid=2908587&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fdeportes%2FA200906839-negro-pr-zapatillas-de-baloncesto-de-hombre-giannis-freak-8-nike%2F", precio_actual: 114.99, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-04" }, // 2026-10-04: w28 ECI adulto, 10 de 13 tallas
     ],
@@ -16355,7 +16456,7 @@ const _rawZapatillas: Zapatilla[] = [
       soporte_lateral: 8,
       estabilidad: 8,
       peso_score: 5,
-      durabilidad_outdoor: 7,
+      durabilidad_outdoor: 3,
       ventilacion: 8,
     },
     categoria_principal: "responsive",
@@ -16389,11 +16490,12 @@ const _rawZapatillas: Zapatilla[] = [
     imagen_principal: "/shoes/adidas-ae-3.webp",
     imagenes: [],
 
-    fuentes: [{ tipo: "weartesters", url: "https://weartesters.com/adidas-anthony-edwards-3-review/", score_original: "8.5/10", fecha: "2026-10-19" }],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/adidas-ae-3/" },{ tipo: "weartesters", url: "https://weartesters.com/adidas-anthony-edwards-3-review/", score_original: "8.5/10", fecha: "2026-10-19" }],
     ultima_actualizacion: "2026-08-24",
     precio_msrp_eur: 130,
     links_compra: [
-      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-anthony-edwards-3%2FKH8537.html", precio_actual: 130, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-11-26" }, // 26-nov: precio de adidas.es; tallas sin contar (una sola referencia)
+      { tienda: "adidas_es", url: "https://www.awin1.com/cread.php?awinmid=77008&awinaffid=2908587&ued=https%3A%2F%2Fwww.adidas.es%2Fzapatilla-anthony-edwards-3%2FKH8537.html", precio_actual: 130, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-12-15" },
       { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-adidas-anthony-edwards-3-snow-camo.html", precio_actual: 129.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-04" }, // 2026-10-04: colorway Snow Camo, caña baja, 6 tallas (41 1/3-46 2/3)
       { tienda: "basketballemotion_es", url: "https://www.basketballemotion.com/es/comprar/zapatillas/adidas/anthony-edwards-3-cold-blooded-sky-tint-bliss-blue-tech-grey-met.", precio_actual: 129.99, disponible: true, tiene_afiliado: false, ultima_verificacion: "2026-10-22" }, // 2026-10-04: JSON-LD InStock, SKU KH8537
       { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-anthony-edwards-3-rojo-hombre-184985.html", precio_actual: 109.90, disponible: true, tiene_afiliado: true, ultima_verificacion: "2026-10-21" }, // 21-oct: 10 tallas (41 1/3 a 47 1/3)
