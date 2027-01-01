@@ -3648,6 +3648,121 @@ const _rawZapatillas: Zapatilla[] = [
     ],
   },
 
+  // NIKE KOBE 10 PROTRO (2026) — ficha oculta: sin compra afiliada en España
+  {
+    id: "nike-kobe-10-protro",
+    slug: "nike-kobe-10-protro",
+    marca: "Nike",
+    modelo: "Kobe 10 Protro",
+    generacion: 10,
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    signature_player: "Kobe Bryant",
+    tecnologia_clave: ["Cushlon 3.0 de largo completo", "Zoom Strobel de largo completo", "Placa de carbono", "Malla técnica con overlays fundidos", "Contrafuerte de TPU y outrigger ancho"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 432, // HoopsGeek
+    altura: "low",
+    horma: "estrecha",
+    drop_mm: 8, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+synthetic",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 9, respuesta: 8,
+      soporte_lateral: 9, estabilidad: 9, peso_score: 5,
+      durabilidad_outdoor: 1, ventilacion: 8,
+    },
+    categoria_principal: "balanced",
+    tags: ["protro", "kobe", "low-top", "signature", "indoor"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [60, 100],
+      estilos: ["equilibrado", "explosivo"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La Protro de la Kobe 10 corrige lo que no gustaba del original: Cushlon 3.0 y Zoom Strobel de largo completo, placa de carbono y un ajuste tipo media bota con mucho agarre al pie. Es de pista cubierta: la goma blanda y el dibujo poco profundo la hacen pobre en exterior.",
+    pros: [
+      "Tracción excelente en pista limpia",
+      "Amortiguación con rebote y buena protección de impacto",
+      "Sujeción y contención lateral firmes (placa de carbono y outrigger ancho)",
+      "Malla ligera y transpirable tras el rodaje",
+    ],
+    contras: [
+      "Nada apta para exterior: la goma blanda se desgasta rápido",
+      "Puntera estrecha: quien tenga el pie ancho debe subir media talla o una",
+      "Sensación de suelo algo apagada en la espuma",
+      "Precio alto para lo que es",
+    ],
+    veredicto: "Una de las mejores Protro para jugar en pista cubierta, con tracción y sujeción de primera. Va ajustada de puntera y no vale para exterior.",
+    imagen_principal: "/shoes/nike-kobe-10-protro.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/nike-kobe-10-protro/" },
+    ],
+    ultima_actualizacion: "2027-01-01",
+    oculto: true,
+    precio_msrp_eur: 190, // Tarifa de EE. UU. (190 USD) en HoopsGeek; sin tarifa en euros comprobada
+    links_compra: [
+      { tienda: "amazon_es", url: "https://www.amazon.es/s?k=Nike+Kobe+10+Protro&tag=canchazapa-21", precio_actual: 190, disponible: false, tiene_afiliado: true, ultima_verificacion: "2027-01-01" },
+    ],
+  },
+
+  // NIKE S.T. CHARGE (2026) — ficha oculta: sin compra afiliada en España
+  {
+    id: "nike-st-charge",
+    slug: "nike-st-charge",
+    marca: "Nike",
+    modelo: "S.T. Charge",
+    año_lanzamiento: 2026,
+    genero: "unisex",
+    tecnologia_clave: ["Cushlon 3.0", "Zoom en el antepié", "Malla reforzada con envoltura de goma", "Suela de goma con dibujo en espiga"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 465, // HoopsGeek
+    altura: "low",
+    horma: "estrecha",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 7, respuesta: 6,
+      soporte_lateral: 8, estabilidad: 7, peso_score: 3,
+      durabilidad_outdoor: 10, ventilacion: 4,
+    },
+    categoria_principal: "traction-king",
+    tags: ["outdoor", "low-top", "durable", "nike"],
+    ideal_para: {
+      posiciones: ["base", "escolta", "alero"],
+      peso_jugador_kg: [60, 95],
+      estilos: ["equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La S.T. Charge es la de Nike para quien juega mucho en exterior: agarra bien en pista limpia y sucia, la suela aguanta el cemento y la envoltura de goma da estructura. A cambio pesa 465 g, ventila poco y el ajuste es justo.",
+    pros: [
+      "Tracción fiable en interior y exterior",
+      "Suela duradera para jugar en cemento",
+      "Buena sujeción de talón según varios probadores",
+      "Precio contenido para una Nike con Zoom",
+    ],
+    contras: [
+      "Pesada para una baja: 465 g",
+      "Poca ventilación y acumula calor",
+      "Ajuste justo: hay quien la nota corta y estrecha",
+      "Amortiguación con poco rebote según parte de los probadores",
+    ],
+    veredicto: "Una zapatilla sólida y duradera para exterior, sin más. Si priorizas ligereza y rebote, hay otras Nike mejores.",
+    imagen_principal: "/shoes/nike-st-charge.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/nike-st-charge/" },
+    ],
+    ultima_actualizacion: "2027-01-01",
+    oculto: true,
+    precio_msrp_eur: 130, // Tarifa de EE. UU. (130 USD) en HoopsGeek; sin tarifa en euros comprobada
+    links_compra: [
+      { tienda: "amazon_es", url: "https://www.amazon.es/s?k=Nike+S.T.+Charge&tag=canchazapa-21", precio_actual: 130, disponible: false, tiene_afiliado: true, ultima_verificacion: "2027-01-01" },
+    ],
+  },
   // PEAK BIG TRIANGLE 4
   {
     id: "peak-big-triangle-4",
