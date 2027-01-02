@@ -7511,6 +7511,7 @@ const _rawZapatillas: Zapatilla[] = [
       { tipo: "evaluacion-propia", url: "https://eu.puma.com/es/es/pd/zapatillas-de-baloncesto-scoot-zeros-iii-unisex/312818" },
     ],
     ultima_actualizacion: "2026-09-01",
+    oculto: true, // 2-ene: su unica afiliada (forumsport_es) esta agotada desde el 1-ene; puma_es no es afiliada. Rescatar si Forum repone
 
     precio_msrp_eur: 81,
     links_compra: [
