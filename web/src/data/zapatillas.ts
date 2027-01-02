@@ -3763,6 +3763,121 @@ const _rawZapatillas: Zapatilla[] = [
       { tienda: "amazon_es", url: "https://www.amazon.es/s?k=Nike+S.T.+Charge&tag=canchazapa-21", precio_actual: 130, disponible: false, tiene_afiliado: true, ultima_verificacion: "2027-01-01" },
     ],
   },
+  // ADIDAS ADIZERO SELECT 3.0 (2025) — oculta: solo 1-2 tallas en su única afiliada (regla de menos de 4)
+  {
+    id: "adidas-adizero-select-30",
+    slug: "adidas-adizero-select-30",
+    marca: "adidas",
+    modelo: "Adizero Select 3.0",
+    generacion: 3,
+    año_lanzamiento: 2025,
+    genero: "unisex",
+    tecnologia_clave: ["Lightstrike en toda la entresuela", "Suela de goma con espiga completa", "Malla fina con overlays fundidos y jaula de TPU", "Shank ancho de doble grosor", "Contrafuerte interno de TPU"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 357, // HoopsGeek
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh+tpu",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 8, respuesta: 8,
+      soporte_lateral: 8, estabilidad: 8, peso_score: 8,
+      durabilidad_outdoor: 4, ventilacion: 9,
+    },
+    categoria_principal: "responsive",
+    tags: ["low-top", "ligera", "guard", "adidas"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 90],
+      estilos: ["explosivo", "equilibrado"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "Una baja ligera de adidas para bases y escoltas rápidos: Lightstrike blando de punta a talón, tracción de espiga completa y una malla muy fina y transpirable. Tiene buen soporte torsional para su peso. La malla fina y la espuma que se comprime con el uso son sus dudas a largo plazo.",
+    pros: [
+      "Tracción excelente en pista limpia",
+      "Ligera y muy transpirable",
+      "Amortiguación Lightstrike blanda y con buena protección para bases",
+      "Buena estabilidad torsional (shank ancho, contrafuerte de TPU)",
+    ],
+    contras: [
+      "Malla fina: la durabilidad a largo plazo es dudosa",
+      "La espuma Lightstrike se comprime con el tiempo",
+      "Corre larga de inicio: casi todos recomiendan media talla menos",
+      "Se ensucia de polvo y pide limpiar la suela",
+    ],
+    veredicto: "Una baja rápida y ligera para pista cubierta, a buen precio si la encuentras en tu talla. Pide media talla menos y no está pensada para exterior.",
+    imagen_principal: "/shoes/adidas-adizero-select-30.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/adidas-adizero-select-30/" },
+    ],
+    ultima_actualizacion: "2027-01-02",
+    oculto: true,
+    precio_msrp_eur: 110, // PVP tachado de Atmósfera Sport
+    links_compra: [
+      { tienda: "atmosfera_sport", url: "https://www.awin1.com/cread.php?awinmid=26255&awinaffid=2908587&ued=https%3A%2F%2Fwww.atmosferasport.es%2Fadidas%2Fzapatillas-de-baloncesto-adidas-adizero-select-30-team-negro-145758.html", precio_actual: 44, disponible: true, tiene_afiliado: true, ultima_verificacion: "2027-01-02" }, // 2-ene: Team Negro, InStock, solo 41 1/3 y 42; el Team Rojo solo 41 1/3
+    ],
+  },
+
+  // ANTA SHOCK WAVE 7 (2025) — oculta: solo 2 tallas en su única afiliada (regla de menos de 4)
+  {
+    id: "anta-shock-wave-7",
+    slug: "anta-shock-wave-7",
+    marca: "Anta",
+    modelo: "Shock Wave 7",
+    generacion: 7,
+    año_lanzamiento: 2025,
+    genero: "unisex",
+    tecnologia_clave: ["Espuma Shock Pro", "Placa de fibra de carbono", "Contrafuerte interno de TPU", "Goma dura con dibujo profundo", "Malla fina con paneles fundidos"],
+    predecesor_id: null,
+    sucesor_id: null,
+    peso_real_g: 356, // HoopsGeek
+    altura: "low",
+    horma: "normal",
+    drop_mm: 10, // ESTIMADO: sin dato publicado
+    tipo_cierre: "cordones",
+    material_superior: "mesh",
+    puntuaciones: {
+      traccion: 9, amortiguacion: 8, respuesta: 8,
+      soporte_lateral: 8, estabilidad: 8, peso_score: 8,
+      durabilidad_outdoor: 8, ventilacion: 8,
+    },
+    categoria_principal: "balanced",
+    tags: ["low-top", "valor", "outdoor", "anta"],
+    ideal_para: {
+      posiciones: ["base", "escolta"],
+      peso_jugador_kg: [55, 90],
+      estilos: ["equilibrado", "explosivo"],
+    },
+    no_recomendada_para: { posiciones: [], estilos: [] },
+    resumen: "La Shock Wave 7 ofrece tracción pegajosa, un antepié con rebote y una goma dura que aguanta el exterior, a un precio contenido. La malla es fina y el dibujo se ensucia de polvo, pero es una opción de valor para bases y escoltas.",
+    pros: [
+      "Tracción muy buena en pista limpia",
+      "Antepié con rebote y talón blando",
+      "Goma dura con dibujo profundo: aguanta bien el exterior",
+      "Buena relación calidad-precio",
+    ],
+    contras: [
+      "Suela sensible al polvo: hay que limpiarla a menudo",
+      "Malla fina y poco premium; la durabilidad a largo plazo es dudosa",
+      "El talón se comprime con jugadores pesados",
+      "Con la malla fina el pie puede moverse en cambios de dirección agresivos",
+    ],
+    veredicto: "Una opción de valor para bases y escoltas que juegan también en exterior. Si la suela se llena de polvo, límpiala antes de jugar.",
+    imagen_principal: "/shoes/anta-shock-wave-7.webp",
+    imagenes: [],
+    fuentes: [
+      { tipo: "hoops-geek", url: "https://www.thehoopsgeek.com/shoe-reviews/anta-shock-wave-7/" },
+    ],
+    ultima_actualizacion: "2027-01-02",
+    oculto: true,
+    precio_msrp_eur: 119.9, // PVP tachado de FuikaOmar
+    links_compra: [
+      { tienda: "fuikaomar_es", url: "https://deals.fuikaomar.es/c?c=37834&m=12&a=511170&r=&u=https%3A%2F%2Fwww.fuikaomar.es%2Fzapatillas-anta-shock-wave-7-moon.html", precio_actual: 89.9, disponible: true, tiene_afiliado: true, ultima_verificacion: "2027-01-02" }, // 2-ene: Moon, InStock, solo 42 y 42,5
+    ],
+  },
   // PEAK BIG TRIANGLE 4
   {
     id: "peak-big-triangle-4",
